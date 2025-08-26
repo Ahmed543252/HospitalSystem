@@ -20,4 +20,4 @@ A hospital management system built in C++ using OOP and STL to manage patient qu
 - `README.md` – this documentation
 
 ## 🔗 Author
-- [Abdallah Rabie](https://github.com/AbdallahRT)
+- [Ahmed Elsayed](https://github.com/Ahmed543252)
